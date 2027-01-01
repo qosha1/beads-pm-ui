@@ -303,6 +303,8 @@ Filter state is synced to URL for shareable views:
 - [Beads](https://github.com/steveyegge/beads) - The original git-native issue tracking system
 - [debugg.ai](https://debugg.ai) - AI-powered debugging and development
 
+Also from the same maker: [Crochet Companion, a crochet pattern maker](https://crochets.site).
+
 ## License
 
 MIT - See [Beads License](https://github.com/steveyegge/beads/blob/main/LICENSE)
